@@ -105,6 +105,59 @@ figcaption { font-size: 13px; color: var(--grau); margin-top: 8px; line-height: 
 .screens img { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid var(--linie); }
 .screens + figcaption, .screens-text { font-size: 13px; color: var(--grau); margin: 0 0 24px; line-height: 1.5; }
 
+/* ---------- Video-Clips ---------- */
+.clips { display: grid; grid-template-columns: 1fr; gap: 20px; margin: 20px 0 8px; justify-items: center; }
+@media (min-width: 620px) { .clips { grid-template-columns: 1fr 1fr; align-items: start; } }
+.clips figure { margin: 0; width: 100%; max-width: 340px; }
+.clips video { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid var(--linie); background: #000; }
+
+/* ---------- Diagramme ---------- */
+.diagramm { margin: 26px 0; padding: 18px; border: 1px solid var(--linie); border-radius: 14px; background: var(--karte); }
+.diagramm-titel { font-weight: 600; color: #fff; margin: 0 0 10px; font-size: 15px; }
+.legende { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; color: var(--grau); margin-bottom: 14px; }
+.legende i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.balken .zeile { display: grid; grid-template-columns: 70px 1fr; align-items: center; gap: 10px; padding: 6px 0; border-top: 1px solid var(--linie); }
+.balken .partei { font-size: 13px; color: var(--text); }
+.balken .paar { display: grid; gap: 2px; }
+.balken .bar { height: 12px; width: calc(var(--w) / 40 * 100%); min-width: 3px; border-radius: 0 4px 4px 0; position: relative; }
+.balken .bar.up { background: #5b8fd6; }
+.balken .bar.feed { background: #e2554a; }
+.balken .bar b { position: absolute; left: calc(100% + 6px); top: 50%; transform: translateY(-50%); font-size: 11px; font-weight: 500; color: var(--grau); white-space: nowrap; }
+.balken .bar:hover { filter: brightness(1.15); }
+.heatmap { font-size: 11px; table-layout: fixed; width: 100%; }
+.heatmap th, .heatmap td { padding: 7px 1px; text-align: center; border-bottom: 2px solid var(--karte); }
+.heatmap thead th { font-size: 10px; color: var(--grau); text-transform: none; letter-spacing: 0; background: transparent; line-height: 1.2; padding: 4px 1px; }
+.heatmap thead th:first-child, .heatmap tbody th { width: 27%; }
+.heatmap tbody th { text-align: left; font-weight: 500; color: var(--text); font-size: 11px; padding-right: 4px; hyphens: manual; }
+@media (min-width: 620px) { .heatmap, .heatmap tbody th { font-size: 13px; } .heatmap thead th { font-size: 12px; } }
+.heatmap td { background: rgba(226, 85, 74, calc(var(--v) / 100)); color: #fff; font-weight: 500; width: auto; }
+.heatmap td:first-child { font-weight: 500; color: #fff; width: auto; }
+
+/* ---------- Schrittfolge ---------- */
+.schritte { list-style: none; padding: 0; margin: 24px 0; counter-reset: s; }
+.schritte li {
+  counter-increment: s;
+  position: relative;
+  background: var(--flaeche);
+  border: 1px solid var(--linie);
+  border-radius: 12px;
+  padding: 12px 16px 12px 58px;
+  margin: 0 0 22px;
+}
+.schritte li::before {
+  content: counter(s);
+  position: absolute; left: 14px; top: 50%; transform: translateY(-50%);
+  width: 30px; height: 30px; border-radius: 50%;
+  background: var(--akzent); color: #111; font-weight: 700; font-size: 15px;
+  display: grid; place-items: center;
+}
+.schritte li:not(:last-child)::after {
+  content: "↓"; position: absolute; left: 50%; bottom: -21px; transform: translateX(-50%);
+  color: var(--grau); font-size: 15px; line-height: 1;
+}
+.schritte strong { display: block; color: #fff; }
+.schritte span { color: var(--grau); font-size: 15px; }
+
 /* ---------- Steckbrief (Fallbeispiele) ---------- */
 .steckbrief {
   background: var(--karte);
@@ -195,7 +248,9 @@ li { margin-bottom: 6px; }
 .zwei > div { background: var(--flaeche); border: 1px solid var(--linie); border-radius: 12px; padding: 16px 18px; }
 .zwei > div.blau h3 { color: var(--blau); }
 .zwei > div.rot h3 { color: var(--akzent); }
+@media (min-width: 620px) { .zwei.drei-spalten { grid-template-columns: 1fr 1fr 1fr; } }
 .zwei h3 { margin-top: 0; }
+.zwei ul { margin: 0; padding-left: 18px; font-size: 15px; }
 .zwei p:last-child { margin-bottom: 0; }
 
 /* ---------- Tabelle ---------- */
