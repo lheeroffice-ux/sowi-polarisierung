@@ -38,15 +38,16 @@
   <h2>Scannen und weiterlesen</h2>
   <p>Jedes Thema hat einen eigenen QR-Code. Scanne ihn mit der Handykamera, um den Artikel zu öffnen.</p>
 
-  <!-- QR-Codes liegen in img/qr/. Neue Seite: QR-Code erzeugen (qr-codes-erstellen.py), SVG nach img/qr/ kopieren und hier einen Block ergänzen. -->
+  <!-- QR-Codes liegen in img/qr/ (werden von qr-codes-erstellen.py automatisch erzeugt).
+       Pro Block: Rubrik, Überschrift, darunter der QR-Code. -->
   <div class="qr-raster">
-    <figure><img src="img/qr/algorithmus.svg" alt="QR-Code zum Artikel Was ist ein Algorithmus"><figcaption><span class="rubrik">Grundlagen</span>Was ist ein Algorithmus?</figcaption></figure>
-    <figure><img src="img/qr/filterblase.svg" alt="QR-Code zum Artikel Filterblase und Echokammer"><figcaption><span class="rubrik">Theorie</span>Filterblase und Echokammer</figcaption></figure>
-    <figure><img src="img/qr/lisa-licentia.svg" alt="QR-Code zum Fallbeispiel Lisa Licentia"><figcaption><span class="rubrik">Fallbeispiel</span>Lisa Licentia</figcaption></figure>
-    <figure><img src="img/qr/cliff.svg" alt="QR-Code zum Fallbeispiel Cliff"><figcaption><span class="rubrik">Fallbeispiel</span>Cliff</figcaption></figure>
-    <figure><img src="img/qr/selbstversuch.svg" alt="QR-Code zu unserem TikTok-Selbstversuch"><figcaption><span class="rubrik">Selbstversuch</span>Unser TikTok-Experiment</figcaption></figure>
-    <figure><img src="img/qr/politik.svg" alt="QR-Code zum Artikel Social Media und Politik"><figcaption><span class="rubrik">Auswirkungen</span>Social Media und Politik</figcaption></figure>
-    <figure><img src="img/qr/quellen.svg" alt="QR-Code zu den Quellen"><figcaption><span class="rubrik">Belege</span>Quellen</figcaption></figure>
+    <section><p class="rubrik">Grundlagen</p><h3>Algorithmus</h3><img src="img/qr/algorithmus.svg" alt="QR-Code zum Artikel Algorithmus"></section>
+    <section><p class="rubrik">Theorie</p><h3>Filterblase</h3><img src="img/qr/filterblase.svg" alt="QR-Code zum Artikel Filterblase und Echokammer"></section>
+    <section><p class="rubrik">Fallbeispiel</p><h3>Lisa Licentia</h3><img src="img/qr/lisa-licentia.svg" alt="QR-Code zum Fallbeispiel Lisa Licentia"></section>
+    <section><p class="rubrik">Fallbeispiel</p><h3>Dennis</h3><img src="img/qr/dennis.svg" alt="QR-Code zum Fallbeispiel Dennis"></section>
+    <section><p class="rubrik">Selbstversuch</p><h3>TikTok-Experiment</h3><img src="img/qr/selbstversuch.svg" alt="QR-Code zu unserem TikTok-Selbstversuch"></section>
+    <section><p class="rubrik">Auswirkungen</p><h3>Politik</h3><img src="img/qr/politik.svg" alt="QR-Code zum Artikel Social Media und Politik"></section>
+    <section><p class="rubrik">Belege</p><h3>Quellen</h3><img src="img/qr/quellen.svg" alt="QR-Code zu den Quellen"></section>
   </div>
 
   <p style="font-size:16px;color:var(--grau)">Die Angaben zu den Fallbeispielen und zur Forschung sind mit Quellen belegt. Die vollständige Liste findest du über den QR-Code „Quellen“.</p>

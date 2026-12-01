@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <!-- Symbolbild (eigene Darstellung), kein Foto der Person -->
+  <defs>
+    <linearGradient id="hg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2c30"/>
+      <stop offset="1" stop-color="#16171a"/>
+    </linearGradient>
+    <clipPath id="rund"><circle cx="150" cy="150" r="150"/></clipPath>
+  </defs>
+  <g clip-path="url(#rund)">
+    <rect width="300" height="300" fill="url(#hg)"/>
+    <circle cx="150" cy="240" r="95" fill="#ff6b5e" opacity=".10"/>
+    <!-- schmale Schultern, Jacke -->
+    <path d="M52 300 C 58 222, 108 202, 150 202 C 192 202, 242 222, 248 300 Z" fill="#33353b"/>
+    <rect x="134" y="176" width="32" height="34" fill="#4d5058"/>
+    <!-- Kopf im Profil-Schatten -->
+    <ellipse cx="150" cy="140" rx="38" ry="48" fill="#4d5058"/>
+    <path d="M112 130 C 110 92, 190 92, 188 130 C 172 112, 128 112, 112 130 Z" fill="#202126"/>
+    <!-- Laptop-Leuchten -->
+    <rect x="96" y="252" width="108" height="10" rx="3" fill="#111214"/>
+    <path d="M106 252 L 116 214 H 184 L 194 252 Z" fill="#1c1d21"/>
+    <rect x="120" y="219" width="60" height="28" rx="2" fill="#ff6b5e" opacity=".55"/>
+  </g>
+</svg>
