@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" font-family="Inter, system-ui, sans-serif">
+  <rect width="720" height="420" fill="#ffffff"/>
+  <!-- Blase -->
+  <circle cx="360" cy="210" r="150" fill="#e8eff6" stroke="#2f5d8a" stroke-width="4" stroke-dasharray="14 8"/>
+  <!-- Person -->
+  <circle cx="360" cy="188" r="22" fill="#111418"/>
+  <path d="M322 256 q38 -64 76 0 z" fill="#111418"/>
+  <!-- Beiträge innen (gleiche Farbe) -->
+  <g fill="#2f5d8a">
+    <rect x="262" y="118" width="64" height="20" rx="5"/>
+    <rect x="394" y="118" width="64" height="20" rx="5"/>
+    <rect x="240" y="200" width="64" height="20" rx="5"/>
+    <rect x="416" y="200" width="64" height="20" rx="5"/>
+    <rect x="276" y="282" width="64" height="20" rx="5"/>
+    <rect x="380" y="282" width="64" height="20" rx="5"/>
+  </g>
+  <!-- Beiträge außen, prallen ab -->
+  <g fill="#b3261e">
+    <rect x="70" y="70" width="64" height="20" rx="5"/>
+    <rect x="586" y="96" width="64" height="20" rx="5"/>
+    <rect x="44" y="300" width="64" height="20" rx="5"/>
+    <rect x="600" y="318" width="64" height="20" rx="5"/>
+  </g>
+  <g fill="#e0a21b">
+    <rect x="150" y="372" width="64" height="20" rx="5"/>
+    <rect x="566" y="214" width="64" height="20" rx="5"/>
+  </g>
+  <g stroke="#5b6272" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M134 88 l70 34 m0 0 l-30 18"/>
+    <path d="M586 114 l-64 30 m0 0 l26 22"/>
+    <path d="M108 304 l90 -24 m0 0 l-14 30"/>
+    <path d="M600 326 l-80 -22 m0 0 l12 30"/>
+  </g>
+  <!-- Beschriftung -->
+  <text x="360" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#111418">Die Filterblase</text>
+  <text x="360" y="388" text-anchor="middle" font-size="14" fill="#2f5d8a" font-weight="600">drinnen: passende Inhalte</text>
+  <text x="560" y="58" text-anchor="middle" font-size="14" fill="#b3261e" font-weight="600">draußen: andere Meinungen</text>
+  <text x="560" y="76" text-anchor="middle" font-size="13" fill="#5b6272">werden seltener angezeigt</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <!-- Symbolbild Selbstversuch (eigene Darstellung) -->
+  <defs>
+    <linearGradient id="hg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2c30"/>
+      <stop offset="1" stop-color="#16171a"/>
+    </linearGradient>
+    <clipPath id="rund"><circle cx="150" cy="150" r="150"/></clipPath>
+  </defs>
+  <g clip-path="url(#rund)">
+    <rect width="300" height="300" fill="url(#hg)"/>
+    <rect x="98" y="52" width="104" height="196" rx="16" fill="#111214" stroke="#5b5e67" stroke-width="4"/>
+    <rect x="108" y="70" width="84" height="150" rx="4" fill="#1c1d21"/>
+    <rect x="116" y="80" width="68" height="34" rx="4" fill="#ff6b5e" opacity=".85"/>
+    <rect x="116" y="122" width="68" height="34" rx="4" fill="#ff6b5e" opacity=".6"/>
+    <rect x="116" y="164" width="68" height="34" rx="4" fill="#ff6b5e" opacity=".85"/>
+    <circle cx="196" cy="196" r="34" fill="none" stroke="#f1f1f1" stroke-width="9"/>
+    <path d="M220 222 L250 252" stroke="#f1f1f1" stroke-width="12" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,221 @@
+/* =========================================================
+   Gestaltung der ganzen Website
+   Farben ändern: nur die Werte unter :root anpassen.
+   Hintergrundbild: img/hintergrund.svg (austauschbar, z. B. gegen ein .jpg).
+   Abdunkelung: Wert bei --abdunkeln (0 = gar nicht, 1 = schwarz).
+   ========================================================= */
+:root {
+  --abdunkeln: .25;                       /* wie dunkel das Foto wird */
+  --grund: #0a0a0b;                       /* Farbe hinter dem Foto */
+  --text: #f3f4f6;                        /* Haupttext */
+  --grau: #aeb4bd;                        /* Nebentext */
+  --linie: rgba(255, 255, 255, .14);      /* feine Linien */
+  --flaeche: rgba(255, 255, 255, .06);    /* leicht hellere Flächen */
+  --karte: rgba(18, 18, 20, .78);         /* Steckbrief-Hintergrund */
+  --akzent: #ff6b5e;                      /* Rot für Hervorhebungen */
+  --blau: #8db8ff;                        /* Links */
+  --max: 680px;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--grund); }
+
+body {
+  margin: 0;
+  color: var(--text);
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+  background: transparent;
+}
+
+/* Fester, abgedunkelter Fotohintergrund (funktioniert auch am Handy) */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(rgba(10, 10, 11, var(--abdunkeln)), rgba(10, 10, 11, calc(var(--abdunkeln) + .1))),
+    url("img/hintergrund.svg") center / cover no-repeat;
+}
+
+/* ---------- Kopfzeile ---------- */
+.kopf {
+  border-bottom: 1px solid var(--linie);
+  padding: 16px;
+}
+.kopf-innen { max-width: var(--max); margin: 0 auto; }
+.kopf .marke {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: .01em;
+}
+.kopf .marke::before {
+  content: "";
+  display: inline-block;
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--akzent);
+  margin-right: 8px;
+  vertical-align: 1px;
+}
+
+/* ---------- Inhalt ---------- */
+main {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 40px 16px 64px;
+}
+
+.rubrik {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--akzent);
+  margin: 0 0 10px;
+}
+
+h1, h2, h3 { font-family: "Montserrat", "Inter", system-ui, sans-serif; line-height: 1.22; letter-spacing: -.01em; color: #f1f1f1; }
+h1 { font-size: clamp(28px, 7.5vw, 42px); font-weight: 700; margin: 0 0 14px; }
+h2 { font-size: 22px; font-weight: 700; margin: 48px 0 12px; }
+h3 { font-size: 17px; font-weight: 600; margin: 24px 0 6px; }
+
+.vorspann { font-size: 19px; color: var(--grau); margin: 0 0 20px; line-height: 1.6; }
+.meta { font-size: 13px; color: var(--grau); margin: 0 0 8px; }
+
+p { margin: 0 0 16px; }
+a { color: var(--blau); text-underline-offset: 2px; }
+strong { font-weight: 600; color: #fff; }
+
+.beleg { color: var(--grau); font-size: .82em; white-space: nowrap; }
+
+/* ---------- Bilder ---------- */
+figure { margin: 28px 0; }
+figure img { width: 100%; height: auto; display: block; border-radius: 12px; }
+figcaption { font-size: 13px; color: var(--grau); margin-top: 8px; line-height: 1.5; }
+
+/* ---------- Screenshots nebeneinander ---------- */
+.screens { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 24px 0 6px; }
+.screens.drei { grid-template-columns: 1fr 1fr; }
+@media (min-width: 620px) { .screens.drei { grid-template-columns: 1fr 1fr 1fr; } }
+.screens img { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid var(--linie); }
+.screens + figcaption, .screens-text { font-size: 13px; color: var(--grau); margin: 0 0 24px; line-height: 1.5; }
+
+/* ---------- Steckbrief (Fallbeispiele) ---------- */
+.steckbrief {
+  background: var(--karte);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  border: 1px solid var(--linie);
+  border-radius: 14px;
+  padding: 20px;
+  margin: 28px 0 8px;
+}
+.steckbrief-kopf { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 12px; }
+.steckbrief-bild {
+  width: 96px; height: 96px; flex: 0 0 96px;
+  border-radius: 50%; overflow: hidden;
+  background: var(--flaeche);
+  box-shadow: 0 0 0 2px var(--linie);
+}
+.steckbrief-bild img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.steckbrief-titel .rubrik { margin-bottom: 4px; }
+.steckbrief-titel h2 { margin: 0; font-size: 24px; }
+.steckbrief-titel .untertitel { font-size: 14px; color: var(--grau); margin: 4px 0 0; line-height: 1.4; }
+.steckbrief dl { margin: 0; display: grid; grid-template-columns: 1fr; font-size: 15px; line-height: 1.45; }
+.steckbrief dl > div { padding: 10px 0; border-top: 1px solid var(--linie); }
+.steckbrief dt { font-size: 12px; color: var(--grau); }
+.steckbrief dd { margin: 2px 0 0; }
+.steckbrief .bildnachweis { font-size: 12px; color: var(--grau); margin: 10px 0 0; line-height: 1.5; }
+@media (min-width: 620px) {
+  .steckbrief { padding: 24px 26px; }
+  .steckbrief-bild { width: 128px; height: 128px; flex-basis: 128px; }
+  .steckbrief-titel h2 { font-size: 28px; }
+  .steckbrief dl { grid-template-columns: 1fr 1fr; column-gap: 28px; }
+}
+
+/* ---------- Hinweise ---------- */
+.kasten {
+  background: var(--flaeche);
+  border: 1px solid var(--linie);
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin: 26px 0;
+}
+.kasten h3 { margin-top: 0; }
+.kasten p:last-child, .kasten ul:last-child { margin-bottom: 0; }
+.kasten.warnung h3, .kasten.warnung strong:first-child { color: var(--akzent); }
+
+blockquote {
+  margin: 30px 0;
+  padding: 0 0 0 18px;
+  border-left: 2px solid var(--akzent);
+  font-size: 20px;
+  line-height: 1.5;
+  font-weight: 500;
+  color: #fff;
+}
+blockquote cite { display: block; font-style: normal; font-weight: 400; font-size: 13px; color: var(--grau); margin-top: 8px; }
+
+ul, ol { padding-left: 20px; margin: 0 0 16px; }
+li { margin-bottom: 6px; }
+
+/* ---------- Links auf der Startseite ---------- */
+.karten { margin: 28px 0; border-top: 1px solid var(--linie); }
+.karte {
+  display: block;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--linie);
+  color: var(--text);
+  text-decoration: none;
+}
+.karte .rubrik { margin-bottom: 2px; }
+.karte h3 { margin: 0 0 4px; font-size: 19px; }
+.karte p { margin: 0; color: var(--grau); font-size: 15px; }
+.karte:hover h3 { color: var(--blau); }
+
+/* ---------- Zeitstrahl ---------- */
+.zeitstrahl { list-style: none; padding: 0; margin: 24px 0 8px; border-left: 1px solid var(--linie); }
+.zeitstrahl li { position: relative; padding: 0 0 16px 20px; margin: 0; }
+.zeitstrahl li::before {
+  content: ""; position: absolute; left: -5px; top: 9px;
+  width: 9px; height: 9px; border-radius: 50%;
+  background: var(--akzent);
+}
+.zeitstrahl li.raus::before { background: var(--blau); }
+.zeitstrahl .wann { display: block; font-size: 13px; font-weight: 600; color: var(--grau); }
+
+/* ---------- Gegenüberstellung ---------- */
+.zwei { display: grid; gap: 12px; margin: 22px 0; }
+@media (min-width: 620px) { .zwei { grid-template-columns: 1fr 1fr; } }
+.zwei > div { background: var(--flaeche); border: 1px solid var(--linie); border-radius: 12px; padding: 16px 18px; }
+.zwei > div.blau h3 { color: var(--blau); }
+.zwei > div.rot h3 { color: var(--akzent); }
+.zwei h3 { margin-top: 0; }
+.zwei p:last-child { margin-bottom: 0; }
+
+/* ---------- Tabelle ---------- */
+.tabelle-wrap { overflow-x: auto; margin: 22px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--linie); }
+th { font-size: 12px; font-weight: 600; color: var(--grau); }
+td:first-child { font-weight: 600; width: 36%; color: #fff; }
+
+/* ---------- Quellen ---------- */
+.quellen { font-size: 15px; line-height: 1.55; }
+.quellen li { margin-bottom: 12px; }
+
+/* ---------- Fußzeile ---------- */
+.fuss {
+  border-top: 1px solid var(--linie);
+  padding: 22px 16px 36px;
+  font-size: 12px;
+  color: var(--grau);
+  line-height: 1.6;
+}
+.fuss-innen { max-width: var(--max); margin: 0 auto; }
+.fuss a { color: var(--grau); }

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <!-- Symbolbild (eigene Darstellung), kein Foto der Person -->
+  <defs>
+    <linearGradient id="hg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8eff6"/>
+      <stop offset="1" stop-color="#cfdcea"/>
+    </linearGradient>
+    <clipPath id="rund"><circle cx="150" cy="150" r="150"/></clipPath>
+  </defs>
+  <g clip-path="url(#rund)">
+    <rect width="300" height="300" fill="url(#hg)"/>
+    <!-- lange Haare hinten -->
+    <path d="M88 132 C 82 70, 218 70, 212 132 L 222 250 L 78 250 Z" fill="#111418"/>
+    <!-- Hals und Schultern -->
+    <rect x="132" y="168" width="36" height="40" fill="#3a4252"/>
+    <path d="M40 300 C 46 222, 104 200, 150 200 C 196 200, 254 222, 260 300 Z" fill="#2f5d8a"/>
+    <!-- Kopf -->
+    <ellipse cx="150" cy="128" rx="44" ry="52" fill="#3a4252"/>
+    <!-- Pony / Haare vorne -->
+    <path d="M104 122 C 104 74, 196 74, 196 122 C 178 98, 130 96, 104 122 Z" fill="#111418"/>
+    <!-- Smartphone-Symbol -->
+    <rect x="198" y="208" width="40" height="66" rx="7" fill="#b3261e"/>
+    <rect x="204" y="216" width="28" height="46" rx="2" fill="#ffffff"/>
+  </g>
+</svg>

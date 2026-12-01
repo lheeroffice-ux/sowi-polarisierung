@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" font-family="Inter, system-ui, sans-serif">
+  <rect width="720" height="440" fill="#ffffff"/>
+  <defs>
+    <marker id="pfeil" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#111418"/>
+    </marker>
+  </defs>
+  <text x="360" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#111418">Der Verstärkungs-Kreislauf</text>
+  <!-- Kreisbahn -->
+  <circle cx="360" cy="230" r="140" fill="none" stroke="#e2ded4" stroke-width="2"/>
+  <!-- Pfeile auf der Bahn -->
+  <g stroke="#111418" stroke-width="2.5" fill="none" marker-end="url(#pfeil)">
+    <path d="M410 98 A140 140 0 0 1 488 170"/>
+    <path d="M496 280 A140 140 0 0 1 430 352"/>
+    <path d="M292 352 A140 140 0 0 1 228 290"/>
+    <path d="M226 168 A140 140 0 0 1 304 98"/>
+  </g>
+  <!-- Stationen -->
+  <g font-size="15" font-weight="600" text-anchor="middle">
+    <rect x="290" y="68" width="140" height="44" rx="22" fill="#2f5d8a"/>
+    <text x="360" y="96" fill="#fff">1 · Klick / Like</text>
+
+    <rect x="440" y="190" width="160" height="62" rx="12" fill="#2f5d8a"/>
+    <text x="520" y="216" fill="#fff">2 · Algorithmus</text>
+    <text x="520" y="236" fill="#fff" font-weight="400" font-size="13">wertet Verhalten aus</text>
+
+    <rect x="270" y="346" width="180" height="62" rx="12" fill="#2f5d8a"/>
+    <text x="360" y="372" fill="#fff">3 · Mehr Ähnliches</text>
+    <text x="360" y="392" fill="#fff" font-weight="400" font-size="13">im Feed</text>
+
+    <rect x="120" y="190" width="160" height="62" rx="12" fill="#b3261e"/>
+    <text x="200" y="216" fill="#fff">4 · Bestätigung</text>
+    <text x="200" y="236" fill="#fff" font-weight="400" font-size="13">Meinung verfestigt sich</text>
+  </g>
+  <!-- Mitte: Community -->
+  <circle cx="360" cy="230" r="62" fill="#f8e9e7" stroke="#b3261e" stroke-width="2"/>
+  <text x="360" y="222" text-anchor="middle" font-size="14" font-weight="700" fill="#b3261e">Community</text>
+  <text x="360" y="241" text-anchor="middle" font-size="12" fill="#111418">Follower, Lob,</text>
+  <text x="360" y="257" text-anchor="middle" font-size="12" fill="#111418">Spenden</text>
+  <!-- Legende -->
+  <g font-size="12" fill="#5b6272">
+    <rect x="24" y="404" width="14" height="14" rx="3" fill="#2f5d8a"/>
+    <text x="44" y="415">Filterblase (Technik)</text>
+    <rect x="24" y="382" width="14" height="14" rx="3" fill="#b3261e"/>
+    <text x="44" y="393">Echokammer (Menschen)</text>
+  </g>
+</svg>

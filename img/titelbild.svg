@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" font-family="Inter, system-ui, sans-serif">
+  <rect width="720" height="360" fill="#ffffff"/>
+  <!-- linke Blase (blau) -->
+  <circle cx="150" cy="185" r="118" fill="#e8eff6" stroke="#2f5d8a" stroke-width="3"/>
+  <g fill="#2f5d8a">
+    <rect x="92" y="120" width="88" height="14" rx="7"/>
+    <rect x="80" y="150" width="120" height="14" rx="7" opacity=".75"/>
+    <rect x="98" y="180" width="100" height="14" rx="7"/>
+    <rect x="86" y="210" width="128" height="14" rx="7" opacity=".75"/>
+    <rect x="108" y="240" width="76" height="14" rx="7"/>
+  </g>
+  <!-- rechte Blase (rot) -->
+  <circle cx="570" cy="185" r="118" fill="#f8e9e7" stroke="#b3261e" stroke-width="3"/>
+  <g fill="#b3261e">
+    <rect x="530" y="120" width="88" height="14" rx="7"/>
+    <rect x="510" y="150" width="120" height="14" rx="7" opacity=".75"/>
+    <rect x="522" y="180" width="100" height="14" rx="7"/>
+    <rect x="506" y="210" width="128" height="14" rx="7" opacity=".75"/>
+    <rect x="536" y="240" width="76" height="14" rx="7"/>
+  </g>
+  <!-- Pfeile vom Handy in die Blasen -->
+  <g stroke="#111418" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="2 9">
+    <path d="M318 170 C 290 150, 280 150, 272 160"/>
+    <path d="M402 170 C 430 150, 440 150, 448 160"/>
+  </g>
+  <path d="M264 168 l10 -14 l4 16 z" fill="#111418"/>
+  <path d="M456 168 l-10 -14 l-4 16 z" fill="#111418"/>
+  <!-- Smartphone -->
+  <rect x="318" y="70" width="84" height="180" rx="14" fill="#111418"/>
+  <rect x="326" y="86" width="68" height="146" rx="5" fill="#ffffff"/>
+  <rect x="334" y="96" width="52" height="22" rx="4" fill="#2f5d8a"/>
+  <rect x="334" y="124" width="52" height="22" rx="4" fill="#b3261e"/>
+  <rect x="334" y="152" width="52" height="22" rx="4" fill="#2f5d8a"/>
+  <rect x="334" y="180" width="52" height="22" rx="4" fill="#b3261e"/>
+  <rect x="334" y="208" width="52" height="16" rx="4" fill="#c9c4b8"/>
+  <!-- Riss in der Mitte -->
+  <path d="M360 270 l-8 18 l12 10 l-8 22" stroke="#5b6272" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="360" y="345" text-anchor="middle" font-size="15" fill="#5b6272">Ein Feed, zwei Welten</text>
+</svg>

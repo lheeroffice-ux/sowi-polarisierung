@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <!-- Hintergrund im Stil der Kurs-Grafik "Sozialwissenschaft Zusatzkurs": Schwarz, Netzwerk, Sprechblasen. Eigene Darstellung. -->
+  <defs>
+    <radialGradient id="glanz1" cx="78%" cy="52%" r="45%">
+      <stop offset="0" stop-color="#2a2a2b" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#0a0a0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glanz2" cx="12%" cy="82%" r="35%">
+      <stop offset="0" stop-color="#1f1f20" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#0a0a0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="schleier" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0.35" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.55" stop-color="#ffffff" stop-opacity=".045"/>
+      <stop offset="0.75" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="#0a0a0b"/>
+  <rect width="1600" height="900" fill="url(#glanz1)"/>
+  <rect width="1600" height="900" fill="url(#glanz2)"/>
+  <rect width="1600" height="900" fill="url(#schleier)"/>
+
+  <!-- Netzwerk-Linien -->
+  <g stroke="#ffffff" stroke-opacity=".07" stroke-width="1.2" fill="none">
+    <path d="M248 36 L474 72 L46 192 L248 36"/>
+    <path d="M46 192 L70 588 L148 768 L396 822"/>
+    <path d="M70 588 L148 768"/>
+    <path d="M1452 102 L1364 328 L1270 534 L1508 482 L1452 102"/>
+    <path d="M1364 328 L1600 230"/>
+    <path d="M1508 482 L1468 700 L1340 836"/>
+    <path d="M1270 534 L1340 836 L960 820"/>
+    <path d="M870 706 L960 820 L1270 534"/>
+    <path d="M1508 482 L1600 640"/>
+    <path d="M396 822 L870 706"/>
+  </g>
+
+  <!-- Netzwerk-Punkte -->
+  <g fill="#ffffff" fill-opacity=".16">
+    <circle cx="248" cy="36" r="6"/>
+    <circle cx="474" cy="72" r="6"/>
+    <circle cx="46" cy="192" r="7"/>
+    <circle cx="70" cy="588" r="7"/>
+    <circle cx="148" cy="768" r="6"/>
+    <circle cx="396" cy="822" r="6"/>
+    <circle cx="1452" cy="102" r="7"/>
+    <circle cx="1364" cy="328" r="7"/>
+    <circle cx="1270" cy="534" r="7"/>
+    <circle cx="1508" cy="482" r="8"/>
+    <circle cx="1468" cy="700" r="7"/>
+    <circle cx="1340" cy="836" r="6"/>
+    <circle cx="960" cy="820" r="6"/>
+    <circle cx="870" cy="706" r="6"/>
+  </g>
+
+  <!-- Sprechblasen -->
+  <g stroke="#ffffff" stroke-opacity=".13" stroke-width="2.5" fill="none" stroke-linejoin="round">
+    <path d="M1272 186 h80 a12 12 0 0 1 12 12 v36 a12 12 0 0 1 -12 12 h-58 l-14 14 v-14 h-8 a12 12 0 0 1 -12 -12 v-36 a12 12 0 0 1 12 -12 z"/>
+    <path d="M196 662 h68 a11 11 0 0 1 11 11 v32 a11 11 0 0 1 -11 11 h-50 l-13 13 v-13 h-5 a11 11 0 0 1 -11 -11 v-32 a11 11 0 0 1 11 -11 z"/>
+  </g>
+  <g fill="#ffffff" fill-opacity=".16">
+    <circle cx="1294" cy="216" r="4.5"/><circle cx="1314" cy="216" r="4.5"/><circle cx="1334" cy="216" r="4.5"/>
+    <circle cx="214" cy="689" r="4"/><circle cx="231" cy="689" r="4"/><circle cx="248" cy="689" r="4"/>
+  </g>
+</svg>
